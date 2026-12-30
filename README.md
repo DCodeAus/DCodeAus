@@ -23,6 +23,10 @@
 - 📏 **[Agent Rules](https://github.com/DCodeAus/agent-rules)**: rules-file templates for AI coding agents that work with any model or tool, plus a linter that catches rules likely to go stale
 - 🌹 **[Rosé All Night](https://github.com/DCodeAus/dusk-rose-theme)**: a low eye-strain VS Code theme (dark and light) with matching terminal colours
 - 📚 **[Atlassian Confluence Scraping](https://github.com/DCodeAus/AtlassianConfluenceScraping)**: moves a team's docs from Confluence to Azure DevOps Wiki or SharePoint, no admin rights needed
+- 🩺 **[WebSphere Restart Check](https://github.com/DCodeAus/WebsphereScripts)**: catches WebSphere servers that start with errors systemd reports as fine, with a clear OK / NOT OK result
+- 🚦 **[Deploy Status for Azure](https://github.com/DCodeAus/DeployStatusAzure)**: a deploy status page for Azure Pipelines: what's deployed where, when, by whom, and whether it's healthy
+- ✍️ **[Liveboard](https://github.com/DCodeAus/WhiteBoardApplication)**: a whiteboard you draw on with finger gestures in the air, using your webcam and on-device hand tracking
+- 📝 **[Notes Transcription](https://github.com/DCodeAus/NotesTranscription)**: turns handwritten notes in a PDF (for example from an e-ink tablet) into Markdown
 - 🔋 **[Codex Battery Monitor](https://github.com/DCodeAus/macCodexBatteryUsageMonitor)**: diagnoses battery drain from screen-capturing AI agents on Apple silicon
 - 🗂️ **[Save Safari Tabs](https://github.com/DCodeAus/SaveSafariTabs)**: saves every open tab to Markdown before an exam or hackathon
 - 🔍 **[Pokemon Finder](https://github.com/DCodeAus/pokemon-finder)**: search any Pokemon by name or Pokédex number using the PokéAPI

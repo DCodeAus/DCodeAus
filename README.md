@@ -19,7 +19,7 @@
 
 ## Tools I've built
 
-- 🐑 **[Flockbar](https://github.com/DCodeAus/flockbar)**: keeps an eye on all your AI coding agents (Claude Code, Codex, Gemini and more) from the menu bar, tray or terminal: who's busy, who's waiting on you, and how hard your computer is working
+- 🐑 **[Flockbar](https://github.com/DCodeAus/flockbar)**: herds your AI coding agents (Claude Code, Codex, Gemini and more) from the menu bar, tray or terminal: who's busy, who's waiting on you, and how hard your computer is working
 - 📏 **[Agent Rules](https://github.com/DCodeAus/agent-rules)**: rules-file templates for AI coding agents that work with any model or tool, plus a linter that catches rules likely to go stale
 - 🌹 **[Rosé All Night](https://github.com/DCodeAus/dusk-rose-theme)**: a low eye-strain VS Code theme (dark and light) with matching terminal colours
 - 📚 **[Atlassian Confluence Scraping](https://github.com/DCodeAus/AtlassianConfluenceScraping)**: moves a team's docs from Confluence to Azure DevOps Wiki or SharePoint, no admin rights needed
